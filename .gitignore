@@ -1,0 +1,13 @@
+.cache/
+.env
+.venv/
+__pycache__/
+*.egg-info/
+*.pyc
+*.safetensors
+*.pt
+*.pth
+*.log
+hf-cache/
+model-cache/
+outputs/
